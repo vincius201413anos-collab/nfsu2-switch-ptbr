@@ -1,0 +1,20 @@
+# Nunca commitar arquivos do jogo, chaves ou pacotes proprietários
+*.BIN
+*.bin
+*.enbak
+*.bak
+*.iso
+*.xiso
+*.xbe
+*.nsp
+*.nsz
+*.xci
+*.7z
+*.rar
+*.zip
+*.xdelta
+*.bps
+*.keys
+saida_ptbr/
+__pycache__/
+*.pyc
